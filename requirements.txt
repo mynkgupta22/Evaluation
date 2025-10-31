@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+psycopg2-binary
+alembic
+python-dotenv
+pytest
+pytest-asyncio
+httpx
+databases
+email-validator
+passlib[bcrypt]
+python-multipart
+jinja2
